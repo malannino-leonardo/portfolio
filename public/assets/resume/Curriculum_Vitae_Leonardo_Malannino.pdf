@@ -10,7 +10,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [ 0 0 595.28 841.89 ] /Contents 4 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> /XObject << /Im1 10 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 6113 >>
+<< /Length 5480 >>
 stream
 q
 0.985 0.975 0.945 rg
@@ -73,313 +73,289 @@ BT
 /F1 9 Tf
 0.150 0.150 0.150 rg
 42.00 705.39 Td
-(Sviluppatore full-stack specializzato nella realizzazione di applicazioni web con TypeScript, React, Next.js) Tj
+(Sviluppatore full-stack, realizzo applicazioni web con TypeScript, React, Next.js e Node.js. Lavoro su tutto) Tj
 ET
 BT
 /F1 9 Tf
 0.150 0.150 0.150 rg
 42.00 692.39 Td
-(e Node.js. Mi occupo dell'intero ciclo di sviluppo: dalla modellazione dei database con PostgreSQL e Supabase) Tj
+(lo stack, dai modelli di dati in PostgreSQL e Supabase fino a interfacce Tailwind CSS responsive e) Tj
 ET
 BT
 /F1 9 Tf
 0.150 0.150 0.150 rg
 42.00 679.39 Td
-(fino alla creazione di interfacce responsive e accessibili con Tailwind CSS. Integro agenti AI direttamente) Tj
-ET
-BT
-/F1 9 Tf
-0.150 0.150 0.150 rg
-42.00 666.39 Td
-(nell'IDE per velocizzare la prototipazione, i test e il rilascio del codice.) Tj
+(accessibili. Uso agenti AI nell'IDE per velocizzare prototipazione, test e rilascio.) Tj
 ET
 q
 0.700 0.350 0.050 rg
-42.00 636.39 4.00 12.00 re
+42.00 649.39 4.00 12.00 re
 f
 Q
 BT
 /F2 11 Tf
 0.100 0.100 0.100 rg
-52.00 637.39 Td
+52.00 650.39 Td
 (COMPETENZE) Tj
 ET
 q
 0.820 0.780 0.700 RG
 0.75 w
-42.00 633.89 m
-553.28 633.89 l
+42.00 646.89 m
+553.28 646.89 l
 S
 Q
 BT
 /F2 9 Tf
 0.100 0.100 0.100 rg
-42.00 622.89 Td
+42.00 635.89 Td
 (Competenze comunicative:) Tj
 ET
 BT
 /F1 9 Tf
 0.220 0.220 0.220 rg
-187.00 622.89 Td
-(Buone capacit\340 comunicative e di lavoro in team sviluppate nel corso degli) Tj
+187.00 635.89 Td
+(Capacit\340 comunicative e di lavoro in team maturate nei progetti scolastici e) Tj
 ET
 BT
 /F1 9 Tf
 0.220 0.220 0.220 rg
-187.00 610.39 Td
-(anni scolastici e in progetti collaborativi online.) Tj
+187.00 623.39 Td
+(nei progetti collaborativi online.) Tj
 ET
 BT
 /F2 9 Tf
 0.100 0.100 0.100 rg
-42.00 595.89 Td
+42.00 608.89 Td
 (Strumenti & Deployment:) Tj
 ET
 BT
 /F1 9 Tf
 0.220 0.220 0.220 rg
-187.00 595.89 Td
+187.00 608.89 Td
 (GitHub  -  Git  -  VS Code  -  Antigravity  -  Claude Code  -  GitHub Copilot ) Tj
 ET
 BT
 /F1 9 Tf
 0.220 0.220 0.220 rg
-187.00 583.39 Td
+187.00 596.39 Td
 (-  XAMPP  -  Vercel  -  Netlify) Tj
 ET
 BT
 /F2 9 Tf
 0.100 0.100 0.100 rg
-42.00 568.89 Td
+42.00 581.89 Td
 (Frontend:) Tj
 ET
 BT
 /F1 9 Tf
 0.220 0.220 0.220 rg
-187.00 568.89 Td
+187.00 581.89 Td
 (HTML  -  CSS  -  JavaScript  -  React  -  Next.js  -  TypeScript  -  Tailwind) Tj
 ET
 BT
 /F1 9 Tf
 0.220 0.220 0.220 rg
-187.00 556.39 Td
+187.00 569.39 Td
 (CSS) Tj
 ET
 BT
 /F2 9 Tf
 0.100 0.100 0.100 rg
-42.00 541.89 Td
+42.00 554.89 Td
 (Backend & Database:) Tj
 ET
 BT
 /F1 9 Tf
 0.220 0.220 0.220 rg
-187.00 541.89 Td
+187.00 554.89 Td
 (PHP  -  MySQL  -  PostgreSQL  -  Node.js  -  Supabase  -  Prisma  -  Apache) Tj
 ET
 BT
 /F2 9 Tf
 0.100 0.100 0.100 rg
-42.00 527.39 Td
+42.00 540.39 Td
 (Animazioni & 3D:) Tj
 ET
 BT
 /F1 9 Tf
 0.220 0.220 0.220 rg
-187.00 527.39 Td
+187.00 540.39 Td
 (Python  -  PyOpenGL  -  PyGame  -  Spline) Tj
 ET
 q
 0.700 0.350 0.050 rg
-42.00 491.89 4.00 12.00 re
+42.00 504.89 4.00 12.00 re
 f
 Q
 BT
 /F2 11 Tf
 0.100 0.100 0.100 rg
-52.00 492.89 Td
+52.00 505.89 Td
 (ESPERIENZA) Tj
 ET
 q
 0.820 0.780 0.700 RG
 0.75 w
-42.00 489.39 m
-553.28 489.39 l
+42.00 502.39 m
+553.28 502.39 l
 S
 Q
 BT
 /F2 10.5 Tf
 0.100 0.100 0.100 rg
-42.00 478.39 Td
+42.00 491.39 Td
 (Sviluppatore Full-Stack Freelance) Tj
 ET
 BT
 /F2 9 Tf
 0.180 0.180 0.180 rg
-454.10 478.39 Td
+454.10 491.39 Td
 (SET 2025 - PRESENTE) Tj
 ET
 BT
 /F2 9.5 Tf
 0.700 0.350 0.050 rg
-42.00 465.39 Td
+42.00 478.39 Td
 (Hyrise Studios \(Studio Freelance\)) Tj
 ET
 BT
 /F1 8.5 Tf
 0.400 0.400 0.400 rg
-425.10 465.39 Td
+425.10 478.39 Td
 (Friuli-Venezia Giulia, Italia) Tj
 ET
 BT
 /F1 9 Tf
 0.220 0.220 0.220 rg
-42.00 452.39 Td
-(Sviluppo e manutenzione di moderne applicazioni web con particolare attenzione per l'esperienza dell'utente) Tj
+42.00 465.39 Td
+(Sviluppo e mantengo applicazioni web per i clienti, curando soprattutto l'aspetto grafico e l'esperienza) Tj
 ET
 BT
 /F1 9 Tf
 0.220 0.220 0.220 rg
-42.00 439.89 Td
-(finale e per il design grafico. Ho integrato profondamente l'intelligenza artificiale nel mio processo di) Tj
-ET
-BT
-/F1 9 Tf
-0.220 0.220 0.220 rg
-42.00 427.39 Td
-(lavoro, sfruttando agenti AI avanzati direttamente all'interno del mio IDE per massimizzare l'efficienza e la) Tj
-ET
-BT
-/F1 9 Tf
-0.220 0.220 0.220 rg
-42.00 414.89 Td
-(qualit\340 del codice.) Tj
+42.00 452.89 Td
+(d'uso. Lavoro con agenti AI nell'IDE, che accelerano la consegna senza abbassare la qualit\340 del codice.) Tj
 ET
 BT
 /F2 9 Tf
 0.700 0.350 0.050 rg
-46.00 400.39 Td
+46.00 438.39 Td
 (-) Tj
 ET
 BT
 /F1 9 Tf
 0.150 0.150 0.150 rg
-56.00 400.39 Td
-(Progettazione e sviluppo di siti web moderni, veloci e completamente responsive.) Tj
+56.00 438.39 Td
+(Progetto e sviluppo siti web moderni, veloci e completamente responsive.) Tj
 ET
 BT
 /F2 9 Tf
 0.700 0.350 0.050 rg
-46.00 387.89 Td
+46.00 425.89 Td
 (-) Tj
 ET
 BT
 /F1 9 Tf
 0.150 0.150 0.150 rg
-56.00 387.89 Td
-(Integrazione di agenti AI nell'IDE di sviluppo.) Tj
+56.00 425.89 Td
+(Uso agenti AI nell'IDE per rilasciare funzionalit\340 pi\371 in fretta.) Tj
 ET
 BT
 /F2 9 Tf
 0.700 0.350 0.050 rg
-46.00 375.39 Td
+46.00 413.39 Td
 (-) Tj
 ET
 BT
 /F1 9 Tf
 0.150 0.150 0.150 rg
-56.00 375.39 Td
-(Collaborazione con i clienti per comprendere le loro esigenze e sviluppare soluzioni su misura.) Tj
+56.00 413.39 Td
+(Parlo con i clienti per capire le loro esigenze e costruire soluzioni su misura.) Tj
 ET
 BT
 /F2 9 Tf
 0.700 0.350 0.050 rg
-46.00 362.89 Td
+46.00 400.89 Td
 (-) Tj
 ET
 BT
 /F1 9 Tf
 0.150 0.150 0.150 rg
-56.00 362.89 Td
-(Integrazione di database relazionali e API sicure.) Tj
+56.00 400.89 Td
+(Collego database relazionali e API sicure.) Tj
 ET
 BT
 /F2 10.5 Tf
 0.100 0.100 0.100 rg
-42.00 338.39 Td
+42.00 376.39 Td
 (Tirocinio IT Support & Networking) Tj
 ET
 BT
 /F2 9 Tf
 0.180 0.180 0.180 rg
-454.10 338.39 Td
+454.10 376.39 Td
 (LUG 2024 - AGO 2024) Tj
 ET
 BT
 /F2 9.5 Tf
 0.700 0.350 0.050 rg
-42.00 325.39 Td
+42.00 363.39 Td
 (u-blox S.p.A. \(Azienda Leader nel settore IoT e Semiconduttori Wireless\)) Tj
 ET
 BT
 /F1 8.5 Tf
 0.400 0.400 0.400 rg
-464.88 325.39 Td
+464.88 363.39 Td
 (Sgonico \(TS\), Italia) Tj
 ET
 BT
 /F1 9 Tf
 0.220 0.220 0.220 rg
-42.00 312.39 Td
-(Tirocinio scolastico focalizzato sul networking e sul supporto IT, con esperienza pratica in un ambiente) Tj
+42.00 350.39 Td
+(Tirocinio scolastico di networking e supporto IT in un'azienda strutturata. Ho aiutato a configurare i) Tj
 ET
 BT
 /F1 9 Tf
 0.220 0.220 0.220 rg
-42.00 299.89 Td
-(aziendale strutturato. Ho fornito assistenza nella configurazione dei dispositivi di rete e nel mantenimento) Tj
-ET
-BT
-/F1 9 Tf
-0.220 0.220 0.220 rg
-42.00 287.39 Td
-(dell'infrastruttura di rete.) Tj
+42.00 337.89 Td
+(dispositivi di rete e a mantenere l'infrastruttura.) Tj
 ET
 BT
 /F2 9 Tf
 0.700 0.350 0.050 rg
-46.00 272.89 Td
+46.00 323.39 Td
 (-) Tj
 ET
 BT
 /F1 9 Tf
 0.150 0.150 0.150 rg
-56.00 272.89 Td
-(Esperienza pratica in un ambiente aziendale ad alta tecnologia a supporto del reparto IT.) Tj
+56.00 323.39 Td
+(Ho affiancato il reparto IT di un'azienda ad alta tecnologia.) Tj
 ET
 BT
 /F2 9 Tf
 0.700 0.350 0.050 rg
-46.00 260.39 Td
+46.00 310.89 Td
 (-) Tj
 ET
 BT
 /F1 9 Tf
 0.150 0.150 0.150 rg
-56.00 260.39 Td
-(Configurazione di apparati di rete aziendali e monitoraggio delle performance di rete.) Tj
+56.00 310.89 Td
+(Ho configurato apparati di rete aziendali e monitorato le prestazioni della rete.) Tj
 ET
 BT
 /F2 9 Tf
 0.700 0.350 0.050 rg
-46.00 247.89 Td
+46.00 298.39 Td
 (-) Tj
 ET
 BT
 /F1 9 Tf
 0.150 0.150 0.150 rg
-56.00 247.89 Td
-(Approfondimento delle tematiche di cybersecurity, policy di accesso e connettivit\340 sicura.) Tj
+56.00 298.39 Td
+(Ho visto da vicino cybersecurity, policy di accesso e connettivit\340 sicura.) Tj
 ET
 
 endstream
@@ -388,7 +364,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [ 0 0 595.28 841.89 ] /Contents 6 0 R /Resources << /Font << /F1 7 0 R /F2 8 0 R /F3 9 0 R >> /XObject << /Im1 10 0 R >> >> >>
 endobj
 6 0 obj
-<< /Length 7354 >>
+<< /Length 6564 >>
 stream
 q
 0.985 0.975 0.945 rg
@@ -442,13 +418,13 @@ BT
 /F1 9 Tf
 0.220 0.220 0.220 rg
 42.00 753.89 Td
-(Sviluppo di interfacce utente responsive e ottimizzate per applicazioni web. Progetti scolastici in team) Tj
+(Sviluppo di interfacce web responsive e ottimizzate, con progetti di gruppo a scuola in cui abbiamo risolto) Tj
 ET
 BT
 /F1 9 Tf
 0.220 0.220 0.220 rg
 42.00 741.39 Td
-(orientati al problem-solving e all'innovazione tecnologica.) Tj
+(problemi concreti.) Tj
 ET
 BT
 /F2 9 Tf
@@ -460,7 +436,7 @@ BT
 /F1 9 Tf
 0.150 0.150 0.150 rg
 56.00 726.89 Td
-(Sviluppo di applicazioni web) Tj
+(Ho sviluppato applicazioni web.) Tj
 ET
 BT
 /F2 9 Tf
@@ -472,7 +448,7 @@ BT
 /F1 9 Tf
 0.150 0.150 0.150 rg
 56.00 714.39 Td
-(Database MySQL/PostgreSQL e architetture client-server) Tj
+(Ho lavorato con database MySQL e PostgreSQL e con architetture client-server.) Tj
 ET
 BT
 /F2 9 Tf
@@ -484,7 +460,7 @@ BT
 /F1 9 Tf
 0.150 0.150 0.150 rg
 56.00 701.89 Td
-(Collaborazione in team per la progettazione e implementazione di progetti accademici) Tj
+(Ho progettato e realizzato progetti scolastici in team.) Tj
 ET
 BT
 /F2 9 Tf
@@ -496,7 +472,7 @@ BT
 /F1 9 Tf
 0.150 0.150 0.150 rg
 56.00 689.39 Td
-(Solida comprensione dei linguaggi C++, HTML, CSS, JavaScript, Python, PHP e MySQL) Tj
+(Ho imparato C++, HTML, CSS, JavaScript, Python, PHP e MySQL.) Tj
 ET
 q
 0.700 0.350 0.050 rg
@@ -544,13 +520,13 @@ BT
 /F1 9 Tf
 0.220 0.220 0.220 rg
 42.00 610.39 Td
-(Iscritto al primo anno del Corso di Laurea Triennale in Informatica, sto costruendo solide basi teoriche e) Tj
+(Sto seguendo la laurea triennale in Informatica a Udine, dove studio algoritmi, strutture dati,) Tj
 ET
 BT
 /F1 9 Tf
 0.220 0.220 0.220 rg
 42.00 597.89 Td
-(pratiche in algoritmi, strutture dati, programmazione avanzata, sistemi operativi e intelligenza artificiale.) Tj
+(programmazione avanzata, sistemi operativi e intelligenza artificiale.) Tj
 ET
 BT
 /F2 9 Tf
@@ -562,265 +538,235 @@ BT
 /F1 9 Tf
 0.150 0.150 0.150 rg
 56.00 583.39 Td
-(Sto seguendo la triennale in informatica presso l'universit\340 di Udine, dove sto costruendo solide basi) Tj
+(Basi teoriche e pratiche di algoritmi, strutture dati e programmazione avanzata.) Tj
+ET
+BT
+/F2 9 Tf
+0.700 0.350 0.050 rg
+46.00 570.89 Td
+(-) Tj
 ET
 BT
 /F1 9 Tf
 0.150 0.150 0.150 rg
 56.00 570.89 Td
-(teoriche e pratiche in algoritmi, strutture dati, programmazione avanzata, sistemi operativi e) Tj
+(Sviluppo le capacit\340 analitiche e critiche che servono per affrontare problemi complessi.) Tj
+ET
+BT
+/F2 9 Tf
+0.700 0.350 0.050 rg
+46.00 558.39 Td
+(-) Tj
 ET
 BT
 /F1 9 Tf
 0.150 0.150 0.150 rg
 56.00 558.39 Td
-(intelligenza artificiale.) Tj
-ET
-BT
-/F2 9 Tf
-0.700 0.350 0.050 rg
-46.00 545.89 Td
-(-) Tj
-ET
-BT
-/F1 9 Tf
-0.150 0.150 0.150 rg
-56.00 545.89 Td
-(Sto approfondendo le capacit\340 analitiche e critiche necessarie per affrontare problemi complessi e) Tj
-ET
-BT
-/F1 9 Tf
-0.150 0.150 0.150 rg
-56.00 533.39 Td
-(sviluppare soluzioni innovative.) Tj
-ET
-BT
-/F2 9 Tf
-0.700 0.350 0.050 rg
-46.00 520.89 Td
-(-) Tj
-ET
-BT
-/F1 9 Tf
-0.150 0.150 0.150 rg
-56.00 520.89 Td
-(Sto esplorando la logica, la matematica e i concetti avanzati di informatica per sviluppare soluzioni) Tj
-ET
-BT
-/F1 9 Tf
-0.150 0.150 0.150 rg
-56.00 508.39 Td
-(innovative.) Tj
+(Studio logica, matematica e concetti avanzati di informatica.) Tj
 ET
 BT
 /F2 10.5 Tf
 0.100 0.100 0.100 rg
-42.00 485.89 Td
+42.00 535.89 Td
 (Diploma di Istruzione Tecnica - Informatica e Telecomunicazioni) Tj
 ET
 BT
 /F2 9 Tf
 0.180 0.180 0.180 rg
-454.10 485.89 Td
+454.10 535.89 Td
 (SET 2021 - GIU 2026) Tj
 ET
 BT
 /F2 9.5 Tf
 0.700 0.350 0.050 rg
-42.00 472.89 Td
+42.00 522.89 Td
 (I.T.T. Guglielmo Marconi) Tj
 ET
 BT
 /F1 8.5 Tf
 0.400 0.400 0.400 rg
-451.62 472.89 Td
+451.62 522.89 Td
 (Staranzano \(GO\), Italia) Tj
 ET
 BT
 /F1 9 Tf
 0.220 0.220 0.220 rg
-42.00 459.89 Td
-(Durante il mio percorso di studi, ho maturato esperienza nella creazione di applicazioni web sicure e) Tj
+42.00 509.89 Td
+(Il percorso di studi mi ha insegnato a costruire applicazioni web sicure e responsive e a lavorare bene nei) Tj
 ET
 BT
 /F1 9 Tf
 0.220 0.220 0.220 rg
-42.00 447.39 Td
-(responsive e nella collaborazione efficace all'interno di progetti di gruppo.) Tj
+42.00 497.39 Td
+(progetti di gruppo.) Tj
 ET
 BT
 /F2 9 Tf
 0.700 0.350 0.050 rg
-46.00 432.89 Td
+46.00 482.89 Td
 (-) Tj
 ET
 BT
 /F1 9 Tf
 0.150 0.150 0.150 rg
-56.00 432.89 Td
-(Formazione completa in sviluppo web, programmazione orientata agli oggetti, architettura di database) Tj
-ET
-BT
-/F1 9 Tf
-0.150 0.150 0.150 rg
-56.00 420.39 Td
-(relazionali e sicurezza informatica.) Tj
+56.00 482.89 Td
+(Sviluppo web, programmazione orientata agli oggetti, database relazionali e sicurezza informatica.) Tj
 ET
 BT
 /F2 9 Tf
 0.700 0.350 0.050 rg
-46.00 407.89 Td
+46.00 470.39 Td
 (-) Tj
 ET
 BT
 /F1 9 Tf
 0.150 0.150 0.150 rg
-56.00 407.89 Td
-(Progettazione di reti di computer, protocolli di switching e routing Cisco e sistemi di telecomunicazione.) Tj
+56.00 470.39 Td
+(Progettazione di reti, protocolli di switching e routing Cisco e sistemi di telecomunicazione.) Tj
 ET
 BT
 /F2 9 Tf
 0.700 0.350 0.050 rg
-46.00 395.39 Td
+46.00 457.89 Td
 (-) Tj
 ET
 BT
 /F1 9 Tf
 0.150 0.150 0.150 rg
-56.00 395.39 Td
-(Attivit\340 pratiche di laboratorio e progetti collaborativi orientati al problem-solving.) Tj
+56.00 457.89 Td
+(Laboratori pratici e progetti di gruppo.) Tj
 ET
 q
 0.700 0.350 0.050 rg
-42.00 357.89 4.00 12.00 re
+42.00 420.39 4.00 12.00 re
 f
 Q
 BT
 /F2 11 Tf
 0.100 0.100 0.100 rg
-52.00 358.89 Td
+52.00 421.39 Td
 (CERTIFICAZIONI) Tj
 ET
 q
 0.820 0.780 0.700 RG
 0.75 w
-42.00 355.39 m
-553.28 355.39 l
+42.00 417.89 m
+553.28 417.89 l
 S
 Q
 BT
 /F2 9.5 Tf
 0.100 0.100 0.100 rg
-42.00 344.39 Td
+42.00 406.89 Td
 (English B2 - Cambridge First Certificate) Tj
 ET
 BT
 /F3 8.5 Tf
 0.400 0.400 0.400 rg
-420.68 344.39 Td
+420.68 406.89 Td
 (\(QCER B2 Intermedio-Superiore\)) Tj
 ET
 BT
 /F3 8.5 Tf
 0.300 0.300 0.300 rg
-54.00 332.39 Td
+54.00 394.89 Td
 (Certificazione linguistica che attesta la capacit\340 di comunicare fluentemente ed efficacemente in contesti) Tj
 ET
 BT
 /F3 8.5 Tf
 0.300 0.300 0.300 rg
-54.00 320.39 Td
+54.00 382.89 Td
 (professionali e internazionali.) Tj
 ET
 BT
 /F2 9.5 Tf
 0.100 0.100 0.100 rg
-42.00 302.39 Td
+42.00 364.89 Td
 (Cisco ITE - IT Essentials) Tj
 ET
 BT
 /F3 8.5 Tf
 0.400 0.400 0.400 rg
-491.40 302.39 Td
+491.40 364.89 Td
 (\(Livello Base\)) Tj
 ET
 BT
 /F3 8.5 Tf
 0.300 0.300 0.300 rg
-54.00 290.39 Td
+54.00 352.89 Td
 (Certificato entry-level che convalida la capacit\340 di assemblare, proteggere e risolvere problemi relativi a) Tj
 ET
 BT
 /F3 8.5 Tf
 0.300 0.300 0.300 rg
-54.00 278.39 Td
+54.00 340.89 Td
 (hardware, software e reti di base per computer.) Tj
 ET
 BT
 /F2 9.5 Tf
 0.100 0.100 0.100 rg
-42.00 260.39 Td
+42.00 322.89 Td
 (Cisco CCNA - Introduction to Networks) Tj
 ET
 BT
 /F3 8.5 Tf
 0.400 0.400 0.400 rg
-464.88 260.39 Td
+464.88 322.89 Td
 (\(Livello Intermedio\)) Tj
 ET
 BT
 /F3 8.5 Tf
 0.300 0.300 0.300 rg
-54.00 248.39 Td
+54.00 310.89 Td
 (Certificazione di livello intermedio che convalida la capacit\340 di installare, configurare e gestire reti) Tj
 ET
 BT
 /F3 8.5 Tf
 0.300 0.300 0.300 rg
-54.00 236.39 Td
+54.00 298.89 Td
 (avanzate commutate e instradate utilizzando protocolli standard di settore.) Tj
 ET
 BT
 /F2 9.5 Tf
 0.100 0.100 0.100 rg
-42.00 218.39 Td
+42.00 280.89 Td
 (ICDL - Full Standard) Tj
 ET
 BT
 /F3 8.5 Tf
 0.400 0.400 0.400 rg
-442.78 218.39 Td
+442.78 280.89 Td
 (\(Standard Internazionale\)) Tj
 ET
 BT
 /F3 8.5 Tf
 0.300 0.300 0.300 rg
-54.00 206.39 Td
+54.00 268.89 Td
 (Una certificazione completa e riconosciuta a livello internazionale che attesta la padronanza delle competenze) Tj
 ET
 BT
 /F3 8.5 Tf
 0.300 0.300 0.300 rg
-54.00 194.39 Td
+54.00 256.89 Td
 (digitali essenziali, dalla produttivit\340 d'ufficio alla sicurezza online e alla collaborazione.) Tj
 ET
 q
 0.880 0.850 0.800 RG
 0.75 w
-42.00 162.39 m
-553.28 162.39 l
+42.00 224.89 m
+553.28 224.89 l
 S
 Q
 BT
 /F1 7.5 Tf
 0.450 0.450 0.450 rg
-42.00 151.39 Td
+42.00 213.89 Td
 (Autorizzo il trattamento dei miei dati personali ai sensi del Dlgs. 196 del 30 giugno 2003 e dell'art. 13 GDPR \(Regolamento UE) Tj
 ET
 BT
 /F1 7.5 Tf
 0.450 0.450 0.450 rg
-42.00 141.39 Td
+42.00 203.89 Td
 (2016/679\).) Tj
 ET
 
@@ -1368,14 +1314,14 @@ xref
 0000000064 00000 n 
 0000000129 00000 n 
 0000000310 00000 n 
-0000006475 00000 n 
-0000006656 00000 n 
-0000014062 00000 n 
-0000014159 00000 n 
-0000014261 00000 n 
-0000014366 00000 n 
+0000005842 00000 n 
+0000006023 00000 n 
+0000012639 00000 n 
+0000012736 00000 n 
+0000012838 00000 n 
+0000012943 00000 n 
 trailer
 << /Size 11 /Root 1 0 R >>
 startxref
-159095
+157672
 %%EOF

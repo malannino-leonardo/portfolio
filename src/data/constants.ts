@@ -285,9 +285,9 @@ export const EXPERIENCE: Experience[] = [
     title: "Freelancer Full Stack Developer",
     company: "Hyrise Studios",
     description: [
-      "Freelance full stack web development, creating dynamic and responsive websites for clients across various industries.",
-      "Collaborated with clients to understand their needs and deliver custom solutions that exceeded expectations.",
-      "Implemented modern web technologies to build scalable and efficient applications.",
+      "Freelance full-stack development of responsive websites and web applications for clients in different industries.",
+      "Work directly with clients to understand what they need and build solutions around it.",
+      "Build with Next.js, React, and TypeScript, backed by Supabase and PostgreSQL.",
     ],
     skills: [
       SkillNames.REACT,
@@ -321,9 +321,9 @@ export const EXPERIENCE: Experience[] = [
     title: "Bachelor's degree in Computer Science",
     company: "University of Udine",
     description: [
-      "Currently pursuing a Bachelor's degree program focused on computer science fundamentals, including programming, data structures, and algorithms.",
-      "Actively developing problem-solving and critical-thinking skills while building a strong foundation in software engineering principles.",
-      "Exploring logic, math, and advanced computer science concepts to develop innovative solutions.",
+      "Studying computer science fundamentals: programming, data structures, and algorithms.",
+      "Building problem-solving and critical-thinking skills on a base of software engineering principles.",
+      "Studying logic, math, and advanced computer science topics.",
     ],
     skills: [
       SkillNames.SCHEME,
@@ -337,10 +337,10 @@ export const EXPERIENCE: Experience[] = [
     title: "Internship Networking",
     company: "U-Blox Italy s.p.a.",
     description: [
-      "School internship focused on networking and IT support, gaining hands-on experience in a corporate environment.",
-      "Provided technical support to employees, resolving hardware and software issues efficiently.", 
-      "Implemented cybersecurity solutions to protect company data.",
-      "Assisted in configuring network devices and maintaining network infrastructure.",
+      "School internship in networking and IT support at a corporate company.",
+      "Troubleshot hardware, software, and connectivity problems for on-site employees.", 
+      "Saw how access controls, network protocols, and basic cybersecurity work in practice.",
+      "Helped configure network devices and maintain the network infrastructure.",
     ],
     skills: [
       SkillNames.CISCO,
@@ -353,8 +353,8 @@ export const EXPERIENCE: Experience[] = [
     title: "High School Diploma in Computer Science and Telecommunication",
     company: "I.S.I.S. Brignoli Einaudi Marconi",
     description: [
-      "Studied computer science, programming, and telecommunication fundamentals, gaining a solid foundation in software development and IT infrastructure.",
-      "Collaborated on school projects involving hardware and software integration, enhancing technical expertise and practical application of learned concepts.",
+      "Studied programming, databases, networks, and telecommunications, with a focus on software development and IT infrastructure.",
+      "Worked on group projects that combined hardware and software, and put what we learned in class into practice.",
     ],
     skills: [
       SkillNames.HTML,

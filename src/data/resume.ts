@@ -83,7 +83,7 @@ export const resumeDataByLocale: Record<ResumeLocale, ResumeDataLocalized> = {
       name: "Leonardo Malannino",
       title: "Full-Stack Developer",
       tagline: "Full-stack developer specializing in TypeScript, Next.js, and AI-assisted workflows.",
-      bio: "Full-stack developer building web applications with TypeScript, React, Next.js, and Node.js. I handle end-to-end implementation from database modeling in PostgreSQL and Supabase to responsive, accessible frontends with Tailwind CSS. My workflow integrates agentic AI tools directly inside the IDE to accelerate prototyping, test coverage, and feature delivery.",
+      bio: "Full-stack developer building web applications with TypeScript, React, Next.js, and Node.js. I work across the whole stack, from PostgreSQL and Supabase data models to responsive, accessible Tailwind CSS frontends. I use AI agents inside the IDE to speed up prototyping, testing, and shipping.",
       email: "leonardo.malannino@gmail.com",
       location: "Friuli-Venezia-Giulia, Italy",
       drivingLicense: "Category B",
@@ -106,7 +106,7 @@ export const resumeDataByLocale: Record<ResumeLocale, ResumeDataLocalized> = {
       certificationsTitle: "Certifications",
       communicationSkillsLabel: "Communication skills",
       communicationSkillsDesc:
-        "Good communication and teamwork skills developed through years of school, freelance client relations, and collaborative online projects.",
+        "Communication and teamwork skills built through school projects, freelance client work, and collaborative online projects.",
       toolsLabel: "Tools & Deployment",
       frontendLabel: "Frontend",
       backendLabel: "Backend & Databases",
@@ -181,12 +181,12 @@ export const resumeDataByLocale: Record<ResumeLocale, ResumeDataLocalized> = {
         period: "SEP 2025 – PRESENT",
         location: "Friuli-Venezia-Giulia, Italy",
         summary:
-          "Development and maintenance of modern web applications with a focus on end-user experience and graphic design. Deeply integrated artificial intelligence into the workflow, utilizing advanced AI agents directly within the IDE to maximize efficiency and code quality.",
+          "I build and maintain web applications for clients, with most of my attention on how they look and how they feel to use. I work with AI agents inside the IDE, which speeds up delivery without lowering code quality.",
         achievements: [
-          "Custom high-performance web applications using Next.js, React, TypeScript, and modern styling solutions.",
-          "Integration of AI coding assistants within the IDE environment to accelerate feature delivery.",
-          "Refined collaborative and client communication skills, translating complex project requirements into scalable, clean, and intuitive user interfaces.",
-          "Integration of backend APIs and databases using Supabase, Node.js, and PostgreSQL for real-time interactivity.",
+          "Built custom web applications with Next.js, React, and TypeScript.",
+          "Use AI coding assistants in the IDE to ship features faster.",
+          "Turn client requirements into clean, intuitive interfaces that scale.",
+          "Connected backend APIs and databases with Supabase, Node.js, and PostgreSQL for real-time features.",
         ],
       },
       {
@@ -197,12 +197,12 @@ export const resumeDataByLocale: Record<ResumeLocale, ResumeDataLocalized> = {
         period: "JUL 2024 – AUG 2024",
         location: "Sgonico (TS), Italy",
         summary:
-          "School internship focused on networking and IT support, getting hands-on experience in a corporate environment. I assisted in configuring network devices and maintaining network infrastructure.",
+          "School internship in networking and IT support at a corporate company. I helped configure network devices and maintain the network infrastructure.",
         achievements: [
-          "Hands-on experience in a high-tech corporate environment assisting the IT infrastructure team.",
-          "Enterprise network hardware devices configuration and network infrastructure monitoring.",
-          "Hardware, software, and connectivity troubleshooting for on-site corporate employees.",
-          "Practical understanding of cybersecurity measures, access controls, and network protocol topologies.",
+          "Worked alongside the IT infrastructure team in a high-tech company.",
+          "Configured enterprise network hardware and monitored the infrastructure.",
+          "Troubleshot hardware, software, and connectivity problems for on-site employees.",
+          "Saw how access controls, network protocols and topologies, and basic cybersecurity work in practice.",
         ],
       },
       {
@@ -210,14 +210,14 @@ export const resumeDataByLocale: Record<ResumeLocale, ResumeDataLocalized> = {
         title: "Student Developer & Project Collaborator",
         company: "I.S.I.S. “Brignoli-Einaudi-Marconi”",
         companyType: "Technical Institute",
-        period: "SEP 2021 – PRESENT",
+        period: "SEP 2021 – JUN 2026",
         location: "Staranzano (GO), Italy",
         summary:
-          "Development of responsive and optimized user interfaces for web applications. Collaboration with design teams to implement high-quality UI/UX.",
+          "Built responsive, optimized web interfaces and worked with design teams to turn their UI/UX into working code.",
         achievements: [
-          "Full-featured web applications incorporating front-to-back database connectivity, authentication, and responsive design.",
-          "Team projects to design, prototype, and implement academic software solutions.",
-          "Foundational programming concepts in C++, Python, PHP, and modern JavaScript/TypeScript.",
+          "Built web applications with database connectivity, authentication, and responsive design, front to back.",
+          "Designed, prototyped, and implemented software in team projects.",
+          "Learned programming fundamentals in C++, Python, PHP, and modern JavaScript and TypeScript.",
         ],
       },
     ],
@@ -230,11 +230,11 @@ export const resumeDataByLocale: Record<ResumeLocale, ResumeDataLocalized> = {
         period: "SEP 2026 – PRESENT",
         location: "Udine (UD), Italy",
         description:
-          "I am currently pursuing a Bachelor's Degree in Computer Science at the University of Udine, where I am expanding my theoretical knowledge and practical skills in software development, algorithms, data structures, and emerging technologies.",
+          "Studying Computer Science at the University of Udine, with coursework in software development, algorithms, data structures, and emerging technologies.",
         highlights: [
-          "Currently pursuing a Bachelor's degree program focused on computer science fundamentals, including programming, data structures, and algorithms.",
-          "Actively developing problem-solving and critical-thinking skills while building a strong foundation in software engineering principles.",
-          "Exploring logic, math, and advanced computer science concepts to develop innovative solutions.",
+          "Core computer science fundamentals: programming, data structures, and algorithms.",
+          "Building problem-solving and critical-thinking skills on a base of software engineering principles.",
+          "Studying logic, math, and advanced computer science topics.",
         ],
       },
       {
@@ -245,11 +245,11 @@ export const resumeDataByLocale: Record<ResumeLocale, ResumeDataLocalized> = {
         period: "SEP 2021 – JUN 2026",
         location: "Staranzano (GO), Italy",
         description:
-          "Through my studies, I have gained experience in building secure, responsive web applications and collaborating effectively within team-based projects.",
+          "My studies here taught me to build secure, responsive web applications and to work well in project teams.",
         highlights: [
-          "Hands-on coursework in secure web application development, database management systems (SQL), and object-oriented programming.",
-          "Network design, switching & routing protocols, network security, and telecommunications theory.",
-          "Emphasis on collaborative group projects, code reviews, and practical lab assignments.",
+          "Coursework in secure web development, SQL database systems, and object-oriented programming.",
+          "Network design, switching and routing protocols, network security, and telecommunications theory.",
+          "Group projects, code reviews, and hands-on lab work.",
         ],
       },
     ],
@@ -289,7 +289,7 @@ export const resumeDataByLocale: Record<ResumeLocale, ResumeDataLocalized> = {
       name: "Leonardo Malannino",
       title: "Sviluppatore Full-Stack",
       tagline: "Sviluppatore full-stack specializzato in TypeScript, Next.js e workflow assistiti da AI.",
-      bio: "Sviluppatore full-stack specializzato nella realizzazione di applicazioni web con TypeScript, React, Next.js e Node.js. Mi occupo dell'intero ciclo di sviluppo: dalla modellazione dei database con PostgreSQL e Supabase fino alla creazione di interfacce responsive e accessibili con Tailwind CSS. Integro agenti AI direttamente nell'IDE per velocizzare la prototipazione, i test e il rilascio del codice.",
+      bio: "Sviluppatore full-stack, realizzo applicazioni web con TypeScript, React, Next.js e Node.js. Lavoro su tutto lo stack, dai modelli di dati in PostgreSQL e Supabase fino a interfacce Tailwind CSS responsive e accessibili. Uso agenti AI nell'IDE per velocizzare prototipazione, test e rilascio.",
       email: "leonardo.malannino@gmail.com",
       location: "Friuli-Venezia Giulia, Italia",
       drivingLicense: "Patente B",
@@ -312,7 +312,7 @@ export const resumeDataByLocale: Record<ResumeLocale, ResumeDataLocalized> = {
       certificationsTitle: "Certificazioni",
       communicationSkillsLabel: "Competenze comunicative",
       communicationSkillsDesc:
-        "Buone capacità comunicative e di lavoro in team sviluppate nel corso degli anni scolastici e in progetti collaborativi online.",
+        "Capacità comunicative e di lavoro in team maturate nei progetti scolastici e nei progetti collaborativi online.",
       toolsLabel: "Strumenti & Deployment",
       frontendLabel: "Frontend",
       backendLabel: "Backend & Database",
@@ -387,12 +387,12 @@ export const resumeDataByLocale: Record<ResumeLocale, ResumeDataLocalized> = {
         period: "SET 2025 – PRESENTE",
         location: "Friuli-Venezia Giulia, Italia",
         summary:
-          "Sviluppo e manutenzione di moderne applicazioni web con particolare attenzione per l’esperienza dell’utente finale e per il design grafico. Ho integrato profondamente l’intelligenza artificiale nel mio processo di lavoro, sfruttando agenti AI avanzati direttamente all’interno del mio IDE per massimizzare l’efficienza e la qualità del codice.",
+          "Sviluppo e mantengo applicazioni web per i clienti, curando soprattutto l'aspetto grafico e l'esperienza d'uso. Lavoro con agenti AI nell'IDE, che accelerano la consegna senza abbassare la qualità del codice.",
         achievements: [
-          "Progettazione e sviluppo di siti web moderni, veloci e completamente responsive.",
-          "Integrazione di agenti AI nell'IDE di sviluppo.",
-          "Collaborazione con i clienti per comprendere le loro esigenze e sviluppare soluzioni su misura.",
-          "Integrazione di database relazionali e API sicure.",
+          "Progetto e sviluppo siti web moderni, veloci e completamente responsive.",
+          "Uso agenti AI nell'IDE per rilasciare funzionalità più in fretta.",
+          "Parlo con i clienti per capire le loro esigenze e costruire soluzioni su misura.",
+          "Collego database relazionali e API sicure.",
         ],
       },
       {
@@ -403,11 +403,11 @@ export const resumeDataByLocale: Record<ResumeLocale, ResumeDataLocalized> = {
         period: "LUG 2024 – AGO 2024",
         location: "Sgonico (TS), Italia",
         summary:
-          "Tirocinio scolastico focalizzato sul networking e sul supporto IT, con esperienza pratica in un ambiente aziendale strutturato. Ho fornito assistenza nella configurazione dei dispositivi di rete e nel mantenimento dell'infrastruttura di rete.",
+          "Tirocinio scolastico di networking e supporto IT in un'azienda strutturata. Ho aiutato a configurare i dispositivi di rete e a mantenere l'infrastruttura.",
         achievements: [
-          "Esperienza pratica in un ambiente aziendale ad alta tecnologia a supporto del reparto IT.",
-          "Configurazione di apparati di rete aziendali e monitoraggio delle performance di rete.",
-          "Approfondimento delle tematiche di cybersecurity, policy di accesso e connettività sicura.",
+          "Ho affiancato il reparto IT di un'azienda ad alta tecnologia.",
+          "Ho configurato apparati di rete aziendali e monitorato le prestazioni della rete.",
+          "Ho visto da vicino cybersecurity, policy di accesso e connettività sicura.",
         ],
       },
       {
@@ -418,12 +418,12 @@ export const resumeDataByLocale: Record<ResumeLocale, ResumeDataLocalized> = {
         period: "SET 2021 – GIU 2026",
         location: "Staranzano (GO), Italia",
         summary:
-          "Sviluppo di interfacce utente responsive e ottimizzate per applicazioni web. Progetti scolastici in team orientati al problem-solving e all'innovazione tecnologica.",
+          "Sviluppo di interfacce web responsive e ottimizzate, con progetti di gruppo a scuola in cui abbiamo risolto problemi concreti.",
         achievements: [
-          "Sviluppo di applicazioni web",
-          "Database MySQL/PostgreSQL e architetture client-server",
-          "Collaborazione in team per la progettazione e implementazione di progetti accademici",
-          "Solida comprensione dei linguaggi C++, HTML, CSS, JavaScript, Python, PHP e MySQL",
+          "Ho sviluppato applicazioni web.",
+          "Ho lavorato con database MySQL e PostgreSQL e con architetture client-server.",
+          "Ho progettato e realizzato progetti scolastici in team.",
+          "Ho imparato C++, HTML, CSS, JavaScript, Python, PHP e MySQL.",
         ],
       },
     ],
@@ -436,11 +436,11 @@ export const resumeDataByLocale: Record<ResumeLocale, ResumeDataLocalized> = {
         period: "SET 2026 – PRESENTE",
         location: "Udine (UD), Italia",
         description:
-          "Iscritto al primo anno del Corso di Laurea Triennale in Informatica, sto costruendo solide basi teoriche e pratiche in algoritmi, strutture dati, programmazione avanzata, sistemi operativi e intelligenza artificiale.",
+          "Sto seguendo la laurea triennale in Informatica a Udine, dove studio algoritmi, strutture dati, programmazione avanzata, sistemi operativi e intelligenza artificiale.",
         highlights: [
-          "Sto seguendo la triennale in informatica presso l'università di Udine, dove sto costruendo solide basi teoriche e pratiche in algoritmi, strutture dati, programmazione avanzata, sistemi operativi e intelligenza artificiale.",
-          "Sto approfondendo le capacità analitiche e critiche necessarie per affrontare problemi complessi e sviluppare soluzioni innovative.",
-          "Sto esplorando la logica, la matematica e i concetti avanzati di informatica per sviluppare soluzioni innovative.",
+          "Basi teoriche e pratiche di algoritmi, strutture dati e programmazione avanzata.",
+          "Sviluppo le capacità analitiche e critiche che servono per affrontare problemi complessi.",
+          "Studio logica, matematica e concetti avanzati di informatica.",
         ],
       },
       {
@@ -451,11 +451,11 @@ export const resumeDataByLocale: Record<ResumeLocale, ResumeDataLocalized> = {
         period: "SET 2021 – GIU 2026",
         location: "Staranzano (GO), Italia",
         description:
-          "Durante il mio percorso di studi, ho maturato esperienza nella creazione di applicazioni web sicure e responsive e nella collaborazione efficace all'interno di progetti di gruppo.",
+          "Il percorso di studi mi ha insegnato a costruire applicazioni web sicure e responsive e a lavorare bene nei progetti di gruppo.",
         highlights: [
-          "Formazione completa in sviluppo web, programmazione orientata agli oggetti, architettura di database relazionali e sicurezza informatica.",
-          "Progettazione di reti di computer, protocolli di switching e routing Cisco e sistemi di telecomunicazione.",
-          "Attività pratiche di laboratorio e progetti collaborativi orientati al problem-solving.",
+          "Sviluppo web, programmazione orientata agli oggetti, database relazionali e sicurezza informatica.",
+          "Progettazione di reti, protocolli di switching e routing Cisco e sistemi di telecomunicazione.",
+          "Laboratori pratici e progetti di gruppo.",
         ],
       },
     ],

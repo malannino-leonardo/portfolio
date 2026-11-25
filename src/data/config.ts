@@ -1,9 +1,9 @@
 const config = {
   title: "Leonardo Malannino | Full-Stack Developer",
   description: {
-    long: "Full-stack developer, handling everything from planning, implementing and maintaining software. I have experience with web development, database design and implementation, and much more.",
+    long: "Full-stack developer. I plan, build, and maintain web applications, from the database design to the interface, and I use AI agents in my IDE to work faster.",
     short:
-      "Full-stack developer, handling everything from planning, implementing and maintaining software.",
+      "Full-stack developer. I plan, build, and maintain web applications, from the database to the interface.",
   },
   keywords: [
     "Leonardo",
