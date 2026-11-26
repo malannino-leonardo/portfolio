@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef } from "react";
-import { motion, useScroll, useTransform } from "framer-motion";
+import { motion, transform, useScroll, useTransform } from "framer-motion";
 import { cn } from "@/lib/utils";
 
 interface SectionWrapperProps extends React.HTMLAttributes<HTMLElement> {
@@ -15,8 +15,15 @@ const SectionWrapper = ({ id, className, children, ...props }: SectionWrapperPro
     offset: ["start end", "end start"],
   });
 
-  const opacity = useTransform(scrollYProgress, [0, 0.2, 0.8, 1], [0, 1, 1, 0]);
-  const scale = useTransform(scrollYProgress, [0, 0.2, 0.8, 1], [0.8, 1, 1, 0.8]);
+  // Function-form useTransform keeps these values JS-driven. Passing scrollYProgress
+  // straight in lets framer-motion offload opacity to a native ScrollTimeline, which
+  // miscomputes the range here and leaves hero/contact dimmed at the page edges.
+  const opacity = useTransform(() =>
+    transform(scrollYProgress.get(), [0, 0.2, 0.8, 1], [0, 1, 1, 0])
+  );
+  const scale = useTransform(() =>
+    transform(scrollYProgress.get(), [0, 0.2, 0.8, 1], [0.8, 1, 1, 0.8])
+  );
 
   return (
     <section

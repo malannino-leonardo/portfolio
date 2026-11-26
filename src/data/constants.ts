@@ -309,7 +309,6 @@ export const EXPERIENCE: Experience[] = [
       SkillNames.POSTGRES,
       SkillNames.VUE,
       SkillNames.NEXTJS,
-      SkillNames.XAMPP,
       SkillNames.NPM,
       SkillNames.NETLIFY,
     ],

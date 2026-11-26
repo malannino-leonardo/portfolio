@@ -142,7 +142,7 @@ body {
 @media print {
   header,
   footer,
-  .print\\:hidden,
+  .print\:hidden,
   canvas {
     display: none !important;
   }

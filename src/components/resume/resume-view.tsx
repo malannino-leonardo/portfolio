@@ -12,7 +12,8 @@ import {
   MapPin,
   Car,
 } from "lucide-react";
-import { SiGithub, SiLinkedin, SiInstagram } from "react-icons/si";
+import { SiGithub, SiInstagram } from "react-icons/si";
+import { FaLinkedin } from "react-icons/fa";
 import { Button } from "@/components/ui/button";
 import { useToast } from "@/components/ui/use-toast";
 import { resumeDataByLocale, ResumeLocale } from "@/data/resume";
@@ -65,7 +66,7 @@ export const ResumeView: React.FC = () => {
     try {
       setIsDownloading(true);
       const pdfBytes = generateResumePDF(locale);
-      const blob = new Blob([pdfBytes], { type: "application/pdf" });
+      const blob = new Blob([pdfBytes as BlobPart], { type: "application/pdf" });
       const url = URL.createObjectURL(blob);
       
       const filename =
@@ -272,7 +273,7 @@ export const ResumeView: React.FC = () => {
                       target="_blank"
                       className="inline-flex items-center gap-1 hover:text-[#1a1916] transition-colors font-medium shrink-0"
                     >
-                      <SiLinkedin className="w-3.5 h-3.5 text-[#0284c7]" />
+                      <FaLinkedin className="w-3.5 h-3.5 text-[#0284c7]" />
                       <span className="text-xs">LinkedIn</span>
                     </Link>
 

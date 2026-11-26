@@ -2,9 +2,6 @@
 const nextConfig = {
   distDir: process.env.BUILD_DIR || '.next',
   reactStrictMode: true,
-  eslint: {
-    ignoreDuringBuilds: true
-  },
   images: {
     remotePatterns: [
       {
@@ -29,12 +26,6 @@ const nextConfig = {
         ],
       },
     ];
-  },
-  webpack: (config) => {
-    config.infrastructureLogging = {
-      level: 'error',
-    };
-    return config;
   },
 };
 

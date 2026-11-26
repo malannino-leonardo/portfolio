@@ -27,7 +27,7 @@ import {
   SiTypescript,
   SiVuedotjs,
   SiHtml5,
-  SiCss3,
+  SiCss,
   SiPhp,
   SiXampp,
   SiVite,
@@ -245,7 +245,7 @@ const PROJECT_SKILLS = {
     title: "CSS",
     bg: "black",
     fg: "white",
-    icon: <SiCss3 />,
+    icon: <SiCss />,
   },
   php: {
     title: "PHP",
