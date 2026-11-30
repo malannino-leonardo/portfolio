@@ -493,67 +493,6 @@ const projects: Project[] = [
     },
   },
   {
-    id: "cl-studio-portfolio",
-    category: "Portfolio website",
-    title: "CL Studio Portfolio",
-    src: "/assets/projects-screenshots/cl-studio-portfolio/landing.webp",
-    screenshots: ["landing.webp"],
-    github: "https://github.com/malannino-leonardo/cl-studio",
-    skills: {
-      frontend: [
-        PROJECT_SKILLS.react,
-        PROJECT_SKILLS.tailwind,
-        PROJECT_SKILLS.next,
-        PROJECT_SKILLS.ts,
-      ],
-      backend: [],
-    },
-    get content() {
-      return (
-        <div>
-          <TypographyP className="font-mono ">
-            CL Studio Portfolio is a modern showcase of creative work and projects with beautiful visuals and smooth animations that make browsing a pleasure.
-          </TypographyP>
-          <ProjectsLinks live={this.live} repo={this.github} />
-          <p className="font-mono mb-2 mt-8">
-            The interface is sleek and modern, designed to highlight the studio&apos;s best work with an engaging layout and plenty of visual appeal.
-          </p>
-          <SlideShow images={[`${BASE_PATH}/cl-studio-portfolio/home.webp`]} />
-
-          <TypographyH3 className="my-4 mt-8">Profiles</TypographyH3>
-          <p className="font-mono mb-2">
-            Browse team member profiles to learn about the talented people behind the studio and their individual expertise.
-          </p>
-          <SlideShow
-            images={[
-              `${BASE_PATH}/cl-studio-portfolio/profile.webp`,
-            ]}
-          />
-
-          <TypographyH3 className="my-4 mt-8">Experience & Data</TypographyH3>
-          <p className="font-mono mb-2">
-            Explore the studio&apos;s background, skills, and experience through an organized overview of their professional journey and key achievements.
-          </p>
-          <SlideShow
-            images={[
-              `${BASE_PATH}/cl-studio-portfolio/experience&data.webp`,
-            ]}
-          />
-
-          <TypographyH3 className="my-4 mt-8">Projects</TypographyH3>
-          <p className="font-mono mb-2">
-            Check out the studio&apos;s impressive portfolio of completed projects, each one showcasing their creativity and technical skill in action.
-          </p>
-          <SlideShow
-            images={[
-              `${BASE_PATH}/cl-studio-portfolio/project-view.webp`,
-            ]}
-          />
-        </div>
-      );
-    },
-  },
-  {
     id: "portfolio",
     category: "Portfolio website",
     title: "My Portfolio",
