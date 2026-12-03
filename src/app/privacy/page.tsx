@@ -40,11 +40,10 @@ export default function PrivacyPage() {
         6(1)(f)).
       </p>
       <p>
-        <strong>Analytics.</strong> The site uses Umami, which does not use
-        cookies and reports only aggregate statistics. If you accept analytics
-        cookies, it also uses Google Analytics. See the{" "}
-        <Link href="/cookies">cookie policy</Link>. Google Analytics runs only with
-        your consent (Art. 6(1)(a)), which you can withdraw at any time.
+        <strong>Analytics.</strong> If you accept analytics cookies, the site
+        uses Google Analytics to measure how it is used. See the{" "}
+        <Link href="/cookies">cookie policy</Link>. It runs only with your
+        consent (Art. 6(1)(a)), which you can withdraw at any time.
       </p>
       <p>
         <strong>Server logs.</strong> The hosting provider processes technical

@@ -5,7 +5,6 @@ import { config } from "@/data/config";
 
 import Header from "@/components/header/header";
 import Footer from "@/components/footer/footer";
-import Script from "next/script";
 import AppOverlays from "@/components/app-overlays";
 import { Providers } from "@/components/providers";
 import CookieConsent from "@/components/cookie-consent";
@@ -65,14 +64,6 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={[inter.variable, archivoBlack.variable, "font-display"].join(" ")} suppressHydrationWarning>
-      <head>
-        <Script
-          defer
-          src={process.env.UMAMI_DOMAIN}
-          data-website-id={process.env.UMAMI_SITE_ID}
-        ></Script>
-        {/* <Analytics /> */}
-      </head>
       <body>
         <Providers>
           <a

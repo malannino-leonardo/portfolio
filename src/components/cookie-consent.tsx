@@ -120,7 +120,7 @@ export default function CookieConsent() {
           </p>
           <div className="mt-4 flex gap-3">
             <Button size="sm" variant="outline" onClick={() => decide("denied")}>
-              Reject
+              Decline
             </Button>
             <Button size="sm" onClick={() => decide("granted")}>
               Accept

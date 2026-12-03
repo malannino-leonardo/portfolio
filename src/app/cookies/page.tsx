@@ -67,15 +67,9 @@ export default function CookiesPage() {
         .
       </p>
 
-      <h2>Cookie-free analytics</h2>
-      <p>
-        The site also uses Umami, which does not set cookies and does not
-        track you across sites.
-      </p>
-
       <h2>Change your choice</h2>
       <p>
-        You can accept or reject analytics cookies at any time. Rejecting
+        You can accept or decline analytics cookies at any time. Declining
         removes the Google Analytics cookies from this site.
       </p>
       <p>
