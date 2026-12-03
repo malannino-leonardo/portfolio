@@ -8,6 +8,7 @@ import Footer from "@/components/footer/footer";
 import Script from "next/script";
 import AppOverlays from "@/components/app-overlays";
 import { Providers } from "@/components/providers";
+import CookieConsent from "@/components/cookie-consent";
 
 export const metadata: Metadata = {
   title: config.title,
@@ -36,6 +37,9 @@ export const metadata: Metadata = {
     title: config.title,
     description: config.description.short,
     images: [config.ogImg],
+  },
+  verification: {
+    google: process.env.GOOGLE_SITE_VERIFICATION,
   },
   robots: {
     index: true,
@@ -81,6 +85,7 @@ export default function RootLayout({
           {children}
           <Footer />
           <AppOverlays />
+          <CookieConsent />
         </Providers>
       </body>
     </html>

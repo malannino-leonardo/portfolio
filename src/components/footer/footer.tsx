@@ -4,6 +4,7 @@ import { footer } from "./config";
 import { Button } from "../ui/button";
 import SocialMediaButtons from "../social/social-media-icons";
 import { config } from "@/data/config";
+import { CookieSettingsButton } from "../cookie-consent";
 
 function Footer() {
   const year = new Date().getFullYear();
@@ -27,6 +28,7 @@ function Footer() {
             </Link>
           );
         })}
+        <CookieSettingsButton className="px-4 text-xs underline-offset-4 hover:underline" />
       </nav>
     </footer>
   );
